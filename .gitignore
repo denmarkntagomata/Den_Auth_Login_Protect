@@ -1,0 +1,15 @@
+# Secrets — NEVER commit real Supabase credentials
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Editor / OS
+.vscode/
+.DS_Store
+*.log
